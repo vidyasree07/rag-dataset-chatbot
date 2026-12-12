@@ -21,6 +21,8 @@ Groq LLM (temperature=0.0, Strict Grounding Prompt)
       │
       ▼
 Grounded Answer / Refusal Message in Streamlit UI
+```
+
 ## Demo Screenshots
 
 | Screen 1 | Screen 2 |
